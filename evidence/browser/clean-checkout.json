@@ -1,0 +1,84 @@
+{
+  "slug": "close-the-tab",
+  "revision": "53d94d7ecd909302720da01d3fc585087f4780a7",
+  "start": "2026-12-25T10:36:27.386Z",
+  "node": "v25.9.0",
+  "packageLock": "2c39806bb0bfe9edc4ea44489a25733beb624a362bb645b9571a0721f55a0545",
+  "commands": [
+    {
+      "name": "npm ci --offline --ignore-scripts --no-fund --no-audit",
+      "ok": true,
+      "ms": 16890
+    },
+    {
+      "name": "npm run typecheck",
+      "ok": true,
+      "ms": 3842
+    },
+    {
+      "name": "npm run lint",
+      "ok": true,
+      "ms": 3313
+    },
+    {
+      "name": "npm test",
+      "ok": true,
+      "ms": 2391,
+      "results": [
+        "ℹ tests 11",
+        "ℹ pass 11",
+        "ℹ fail 0",
+        "ℹ skipped 0"
+      ]
+    },
+    {
+      "name": "npm run verify:case",
+      "ok": true,
+      "ms": 1296
+    },
+    {
+      "name": "npm run build",
+      "ok": true,
+      "ms": 8051
+    }
+  ],
+  "distChecks": [
+    {
+      "file": "dist/assets/common-DxBNRrRx.js",
+      "same": true
+    },
+    {
+      "file": "dist/assets/common-eTPYoVhE.css",
+      "same": true
+    },
+    {
+      "file": "dist/assets/index-MjFnSj2w.js",
+      "same": true
+    },
+    {
+      "file": "dist/assets/index-PEMCKFaN.css",
+      "same": true
+    },
+    {
+      "file": "dist/assets/index_bg-Weirz-tA.wasm",
+      "same": true
+    },
+    {
+      "file": "dist/assets/practice-BS5miyHs.js",
+      "same": true
+    },
+    {
+      "file": "dist/assets/practice-hLWa7aeQ.css",
+      "same": true
+    },
+    {
+      "file": "dist/index.html",
+      "same": true
+    },
+    {
+      "file": "dist/practice.html",
+      "same": true
+    }
+  ],
+  "end": "2026-12-25T10:37:03.185Z"
+}

@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "fullDecode": true,
+    "expectedDuration": true,
+    "expectedFrames": true,
+    "hd": true,
+    "h264": true,
+    "chrominance": true,
+    "fps": true,
+    "fastStart": true,
+    "srtMatchesTimeline": true,
+    "noBlackIntervals": true,
+    "audioLevel": true
+  },
+  "duration": 135,
+  "frameCount": 4050,
+  "frameRate": "30/1",
+  "sizeBytes": 5604422,
+  "video": "h264",
+  "pixelFormat": "yuv420p",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "audio": {
+    "codec": "aac",
+    "duration": "135.000000",
+    "peak": "-9.3 dB",
+    "silentIntervals": [
+      "silence_start: 17.3913",
+      "silence_end: 18.4547 | silence_duration: 1.0634",
+      "silence_start: 26.4601",
+      "silence_end: 27.6875 | silence_duration: 1.22744",
+      "silence_start: 42.4475",
+      "silence_end: 45.4465 | silence_duration: 2.999",
+      "silence_start: 101.433",
+      "silence_end: 102.695 | silence_duration: 1.26227"
+    ]
+  },
+  "blackIntervals": [],
+  "cues": 25,
+  "reviewFrames": [
+    "review/002s.jpg",
+    "review/020s.jpg",
+    "review/040s.jpg",
+    "review/062s.jpg",
+    "review/092s.jpg",
+    "review/134s.jpg"
+  ],
+  "scope": "Full stream decode, timestamp and format checks. Inspect review frames for content and caption alignment."
+}

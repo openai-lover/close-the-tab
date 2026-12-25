@@ -1,0 +1,183 @@
+{
+  "title": "Close the Tab",
+  "duration": 135,
+  "actions": [
+    [
+      0.4,
+      "click",
+      "[data-run]"
+    ],
+    [
+      45,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      83.5,
+      "click",
+      "[data-close]"
+    ],
+    [
+      84,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      102,
+      "click",
+      "[data-device]"
+    ],
+    [
+      119,
+      "click",
+      "[data-close]"
+    ],
+    [
+      120,
+      "click",
+      "[data-fault]"
+    ]
+  ],
+  "thumb": 20,
+  "checks": [
+    2,
+    20,
+    40,
+    62,
+    92,
+    134
+  ],
+  "viewport": [
+    1440,
+    720
+  ],
+  "replayHz": 2,
+  "captions": [
+    [
+      0,
+      5,
+      "I signed in. Can I still receive at the same address?"
+    ],
+    [
+      5,
+      8,
+      "Let’s close the tab."
+    ],
+    [
+      8,
+      13,
+      "This is a practice upgrade. Same passkey, fresh session."
+    ],
+    [
+      13,
+      18,
+      "The new address passes the format check too."
+    ],
+    [
+      18,
+      22,
+      "Look at the two addresses. They’re different."
+    ],
+    [
+      22,
+      27,
+      "A format check alone would let me share the wrong one."
+    ],
+    [
+      27,
+      32,
+      "Restore the original settings. Build the address again."
+    ],
+    [
+      32,
+      37,
+      "This time, all four public fields match."
+    ],
+    [
+      37,
+      45,
+      "I can preview the card. This exercise never sends a payment link."
+    ],
+    [
+      45,
+      51,
+      "Here’s the evidence from Chrome, using a virtual authenticator."
+    ],
+    [
+      51,
+      57,
+      "We registered a practice passkey and verified the sign-in."
+    ],
+    [
+      57,
+      64,
+      "The Anoma software used a private result to derive the receiving keys."
+    ],
+    [
+      64,
+      69,
+      "Each attempt began in a fresh document."
+    ],
+    [
+      69,
+      75,
+      "We kept the credential and the authenticator input fixed."
+    ],
+    [
+      75,
+      79,
+      "Only one application setting changed."
+    ],
+    [
+      79,
+      84,
+      "This was our upgrade test. No AnomaPay incident occurred."
+    ],
+    [
+      84,
+      90,
+      "Now remove the original address from the comparison."
+    ],
+    [
+      90,
+      96,
+      "The app can still build an address. But what can it compare it to?"
+    ],
+    [
+      96,
+      102,
+      "With no trusted reference, the preview stays closed."
+    ],
+    [
+      102,
+      106,
+      "Device support matters too."
+    ],
+    [
+      106,
+      113,
+      "A passkey can work even when the required private result is missing."
+    ],
+    [
+      113,
+      119,
+      "A cancelled check also leaves the address unverified."
+    ],
+    [
+      119,
+      126,
+      "Our browser test used a virtual device. A physical device is still pending."
+    ],
+    [
+      126,
+      131,
+      "Before sharing a receiving card, try closing the tab."
+    ],
+    [
+      131,
+      135,
+      "Can you recreate the same address?"
+    ]
+  ],
+  "website": "close-the-tab-kyuminkim.vercel.app"
+}
