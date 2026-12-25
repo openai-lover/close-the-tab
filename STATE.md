@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# SUBMITTED · Close the Tab
 
-Latest verified public revision [3db15f7e41](https://github.com/openai-lover/close-the-tab/commit/3db15f7e4172b2e055fcedf7c1d874a1dd1bd8d1) · [App](https://close-the-tab-kyuminkim.vercel.app/) · [Video](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · AnomaPay · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136418996891402544) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+The [HackQuest project](https://www.hackquest.io/ko/projects/Close-the-Tab) received a submission success message for AnomaPay. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
+
+The Anoma SDK ran with a browser virtual authenticator. No hardware credential or real receiving address is claimed.
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 # Close the Tab
 

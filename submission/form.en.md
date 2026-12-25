@@ -1,4 +1,29 @@
 # Close the Tab
+
+## HackQuest entry fields
+
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
+
+Project — Close the Tab
+
+Prize track — AnomaPay
+
+Codebase URL — https://github.com/openai-lover/close-the-tab
+
+App website URL — https://close-the-tab-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136418996891402544
+
+Video pitch URL — https://close-the-tab-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — AnomaPay
+
+The [HackQuest project](https://www.hackquest.io/ko/projects/Close-the-Tab) received a submission success message for AnomaPay. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
+
+The Anoma SDK ran with a browser virtual authenticator. No hardware credential or real receiving address is claimed.
+
+## Supporting project description
+
 AnomaPay — Onchain Privacy Made Easy · KYUMIN KIM · solo
 
 Signing in is only the first check.
@@ -11,4 +36,4 @@ Replay the change, inspect the signed configuration and compare the local SDK ex
 
 [Website](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/close-the-tab) · [Verification](https://github.com/openai-lover/close-the-tab/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
+OpenAI tools assisted with implementation and media.
