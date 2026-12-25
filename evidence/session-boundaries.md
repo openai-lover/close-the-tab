@@ -1,0 +1,9 @@
+# Fresh-session controls
+
+2026-12-25, macOS arm64, Chrome 159.0.8154.113. Chrome DevTools Protocol supplied the virtual authenticator only. Application calls ran in the browser through WebAuthn and the SDK WASM. A dedicated loopback verifier used SimpleWebAuthn to check signed challenges, RP ID, origin, credential ID, counter and user verification. It retained verification keys only until shutdown. No official account was used.
+
+Only setting A or B in an Ed25519-signed practice manifest reaches the SDK. The bundled verification key authenticates the configuration within a trusted build. Replacing the bundle and key together is outside that scope. Re-signing with scripts/sign.mjs creates a new pin and discards its private key.
+
+Each rebuild opens a new document with fresh challenge and ID. Web Locks serialize active operations. Back-forward cache restores and stale responses cannot restore a verdict. The browser holds a credential identifier, revision and public comparison address on this dedicated origin. The reference is read only after SDK generation. The fourth check deletes the original public address first. Ten POST requests were observed, no PRF client extension was sent. Signatures and authenticator data exist transiently for local verification. No private key, credential record or PRF result is exported to the transcript. This test does not audit all browser or OS storage.
+
+The initial Node loader could not fetch a file URL. An offline-only loader now serves the exact installed WASM artifact, refusing every other URL. The second virtual run after visual corrections took 53, 48 and 49 ms respectively. These timings include local verification through reconstruction. They do not predict device authentication time. Browser hardware and human comprehension tests remain outstanding.

@@ -1,0 +1,34 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {check} from '../scripts/offline.ts'
+import {rebuild,compare} from '../src/anoma/address.ts'
+import {config} from '../src/session/config.ts'
+import {decide} from '../src/decision/index.ts'
+import run from '../evidence/address-match.json' with {type:'json'}
+import manifest from '../src/session/manifest.json' with {type:'json'}
+test('SDK A/B/A′ with a synthetic PRF result',async()=>{const r=await check();assert.ok(r.original.same);assert.deepEqual(r.changed.fields,[false,false,false,false])})
+test('missing PRF fails closed',async()=>assert.rejects(rebuild({getClientExtensionResults:()=>({})},'A')))
+test('invalid address rejected',async()=>{
+ const addr=await rebuild({getClientExtensionResults:()=>({prf:{results:{first:new Uint8Array(32)}}})},'A')
+ assert.throws(()=>compare(addr,addr.slice(0,-1)+'0'))
+})
+test('reject other origins and setting tampering',async()=>{
+ await assert.rejects(config('https://example.org'))
+ const x=structuredClone(manifest); x.manifest.settings.A='rogue'; await assert.rejects(config(x.manifest.origin,x))
+})
+test('virtual transcript and missing reference',()=>{
+ assert.equal(decide(run.rows,run.environment).status,'verified')
+ assert.equal(run.withoutReference.same,null)
+ assert.equal(run.postsContainingPrf,0)
+})
+test('unsupported or incomplete recording',()=>{
+ assert.equal(decide(run.rows,'production').status,'inconclusive')
+ assert.equal(decide(run.rows.slice(0,1),run.environment).status,'inconclusive')
+})
+for(const [name,props] of Object.entries({credential:{credential:false},session:{session:run.rows[0].session},version:{setting:'X'},cancelled:{verified:false},stale:{same:true}})){
+ test(name+' rejected',()=>{
+ const rows=structuredClone(run.rows)
+ Object.assign(rows[1],props)
+ assert.equal(decide(rows,run.environment).status,'rejected')
+ })
+}

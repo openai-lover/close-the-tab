@@ -1,0 +1,34 @@
+# Close the Tab
+
+**Signing in is only the first check.** Can a creator rebuild the original Anoma Pay Address before sharing? This practice app does not generate payment links, show complete addresses or move funds.
+
+[Public link status](submission/links.json) · [SDK integration](src/anoma/address.ts) · [Redacted recording](evidence/address-match.json) · [Limits](evidence/session-boundaries.md)
+
+1. Select **Close and reopen**. Follow one virtual passkey across new browser documents.
+2. Compare two valid addresses. Only the practice setting passed to Anoma changes.
+3. Watch the original setting restore all four fields. Inspect evidence, then remove the reference.
+
+## Reproduce
+
+Use Node 25.9.0 and npm 11. The public page replays the recorded comparisons without contacting an authenticator. Playback takes 37 seconds to the last state by design.
+
+```sh
+npm ci --ignore-scripts
+npm run lint
+npm test
+npm run verify:case
+npm run build
+npm run preview
+```
+
+The verifier executes a separate deterministic synthetic PRF vector through the real SDK, checks the redacted recording for consistency and reports physical-device evidence as inconclusive. The public transcript cannot identify an authenticator or prove its private output.
+
+## Dedicated local experiment
+
+Use Chrome with WebAuthn PRF and OpenSSL. After building, run `npm run virtual` with Google Chrome installed. This launches a temporary browser profile using a virtual CTAP2 authenticator and a loopback verifier. Only this automated profile accepts the temporary test TLS certificate. To record a new, randomized comparison locally, run `node scripts/virtual.mjs --record` and rebuild. Do not publish recordings from personal accounts.
+
+For a supervised hardware test, run `npm run practice` on an isolated test machine. The RP is locked to https://localhost:4543. Configure trusted local TLS for manual testing before involving a real device. Never use the production AnomaPay site, credentials or money. Register a new dedicated practice passkey, rebuild A, open a fresh session, rebuild B, then reopen with A. Remove the local comparison and delete the practice passkey in the device settings separately. Hardware behavior remains untested. A production origin would require new signed settings, new registration and independent testing.
+
+The [official guide](https://docs.anoma.net/key-management) shows a single argument. Version 2.0.1 [implementation](https://github.com/anoma/anoma-app-sdk/blob/7358d3a0f41797b9e732872fd4b86e54166dd270/src/keys/services.ts) requires the extra setting. SDK integrity and ARM bindings 2.0.0 are pinned in package-lock.json. [Key precautions](https://docs.anoma.net/best-practices) guide the local separation. The experiment does not establish a product defect or guarantee future recovery. Passwordless authentication alone does not regenerate these public fields.
+
+Built by KYUMIN KIM with OpenAI Codex assistance. Original code and design, system fonts. No license for redistribution of project code is granted here. Dependencies retain their respective licenses, including the Apache-2.0 Anoma SDK and ARM bindings.

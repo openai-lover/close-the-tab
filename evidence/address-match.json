@@ -1,0 +1,73 @@
+{
+  "environment": "Chromium virtual authenticator",
+  "browser": "159.0.8154.113",
+  "time": "2026-12-25T10:24:14.757Z",
+  "sdk": "2.0.1",
+  "rows": [
+    {
+      "session": "4cd4e72f-6a3a-419f-9cc5-1e5f7245806f",
+      "setting": "A",
+      "label": "42QuoWBf…RKGJGvy",
+      "format": true,
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "same": null,
+      "verified": true,
+      "prf": true,
+      "credential": true,
+      "ms": 52
+    },
+    {
+      "session": "2811f114-22a2-4f15-b0e6-721518a46851",
+      "setting": "B",
+      "label": "4WasTPp1…MkBNtU1",
+      "format": true,
+      "fields": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "same": false,
+      "verified": true,
+      "prf": true,
+      "credential": true,
+      "ms": 45
+    },
+    {
+      "session": "8d482c0a-9c91-4337-b24d-85a13956ad6d",
+      "setting": "A",
+      "label": "42QuoWBf…RKGJGvy",
+      "format": true,
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "same": true,
+      "verified": true,
+      "prf": true,
+      "credential": true,
+      "ms": 48
+    }
+  ],
+  "withoutReference": {
+    "session": "4689a91c-ce11-499f-accc-6a1a4af14ee6",
+    "setting": "A",
+    "label": "42QuoWBf…RKGJGvy",
+    "format": true,
+    "fields": [],
+    "same": null,
+    "verified": true,
+    "prf": true,
+    "credential": true,
+    "ms": 46
+  },
+  "postCount": 10,
+  "postsContainingPrf": 0
+}
