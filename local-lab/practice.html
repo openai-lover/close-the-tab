@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Local device lab | Close the Tab</title></head>
+<body><main>
+<strong>Practice only · Do not send funds</strong>
+<h1>Can this browser check?</h1>
+<p id="support">Checking browser capabilities locally…</p>
+<p>No authentication starts on page load. A browser capability alone does not confirm device support. No wallet or account is needed.</p>
+<details><summary>Optional supervised test</summary>
+<p>Use an isolated test profile and a new disposable practice passkey. Do not choose a personal passkey. The local verifier forgets verification keys when stopped. Each action below needs separate approval.</p>
+<label><input id="opt" type="checkbox" autocomplete="off"> I authorize this one practice action on my test device.</label>
+<div><button id="create" disabled>Register practice passkey</button><button id="a" disabled>Rebuild A</button><button id="b" disabled>Rebuild B</button></div>
+<p>Run A, A, B, A in separate documents. Read the result after each step. Drop the reference and run A once more.</p>
+</details>
+<p role="status">Ready</p>
+<button id="drop">Drop comparison address</button>
+<button id="clear">Clear device records</button>
+<p>Remove the disposable practice passkey separately in your device settings. Clearing this page does not remove it.</p>
+</main><script type="module" src="/src/passkey/device.ts"></script></body></html>

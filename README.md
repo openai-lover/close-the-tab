@@ -1,5 +1,7 @@
 # Close the Tab
 
+[Interactive demo](https://close-the-tab-kyuminkim.vercel.app/) · [English pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/close-the-tab/blob/3db15f7e4172b2e055fcedf7c1d874a1dd1bd8d1/src/anoma/address.ts) · [Release checks](deployments/release.json)
+
 **Signing in is only the first check.** Can a creator rebuild the original Anoma Pay Address before sharing? This practice app does not generate payment links, show complete addresses or move funds.
 
 [Public link status](submission/links.json) · [SDK integration](src/anoma/address.ts) · [Redacted recording](evidence/address-match.json) · [Limits](evidence/session-boundaries.md)
@@ -32,3 +34,13 @@ For a supervised hardware test, run `npm run practice` on an isolated test machi
 The [official guide](https://docs.anoma.net/key-management) shows a single argument. Version 2.0.1 [implementation](https://github.com/anoma/anoma-app-sdk/blob/7358d3a0f41797b9e732872fd4b86e54166dd270/src/keys/services.ts) requires the extra setting. SDK integrity and ARM bindings 2.0.0 are pinned in package-lock.json. [Key precautions](https://docs.anoma.net/best-practices) guide the local separation. The experiment does not establish a product defect or guarantee future recovery. Passwordless authentication alone does not regenerate these public fields.
 
 Built by KYUMIN KIM with OpenAI Codex assistance. Original code and design, system fonts. No license for redistribution of project code is granted here. Dependencies retain their respective licenses, including the Apache-2.0 Anoma SDK and ARM bindings.
+
+## Fresh-document control
+
+The optional [isolated lab](local-lab/README.md) repeats the original setting in a new document before testing the configuration change. The [virtual authenticator result](local-lab/observations/virtual.json) preserves field comparisons and timings. No hardware test or participant study has been conducted. The public demo does not serve this separate exercise.
+
+## Reproducibility
+
+[Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
+
+The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.

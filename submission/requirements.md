@@ -13,3 +13,9 @@ The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful
 - AnomaPay explicitly welcomes LLM assistance. Show how the partner solves a user problem and makes privacy usable.
 
 The Anoma SDK is integrated directly. A virtual authenticator passed the controlled comparison. Hardware and real user value remain unverified. This project makes no recovery or transfer claim. Confirm all links and form fields independently.
+
+## Publication check
+
+[Source](https://github.com/openai-lover/close-the-tab) · [Demo](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
+
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.

@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "3db15f7e4172b2e055fcedf7c1d874a1dd1bd8d1",
+  "repository": "https://github.com/openai-lover/close-the-tab",
+  "website": "https://close-the-tab-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:45:27.516000+00:00",
+  "deploymentId": "dpl_34y1jZ2R6LdPmNCRt5FK4AYw6hUg",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "close-the-tab",
+    "url": "https://close-the-tab-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:45:49.065Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'self'; connect-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'",
+        "title": "Close the Tab | AnomaPay practice",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Close and reopen Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format New session Awaiting reopen Which address will reopen? Only one belongs to the original setup. ✳ Inspect evidence Remove reference Try on this device",
+        "overflowAt": [],
+        "middle": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Pause Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format Changed B 4WasTPp1…MkBNtU1 ✓ Valid format Both formats are valid Check all four public fields. ✳ Inspect evidence Remove reference Try on this device",
+        "final": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Replay Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format Restored A′ 42QuoWBf…RKGJGvy ✓ Valid format Same address on this device Preview only. Sharing stays off. ✳ Inspect evidence Remove reference Try on this device",
+        "changed": true,
+        "evidence": "Close Why was sharing paused? Only the SDK setting changed. Chrome verified the same virtual credential in each fresh document. The authenticator’s PRF input stayed fixed. Compared with A B A′ Authority key Different Same Discovery key Different Same Encryption key Different Same Nullifier commitment Different Same Format Valid Valid A, B and A′ took 52, 45 and 48 ms in this local test. Removing the original still produced an address in 46 ms, with no match verdict. Anoma SDK 2.0.1 · Chrome 159.0.8154.113 Recorded 2026-12-25T10:24:14.757Z Physical device untested. No funds, recovery claim or AnomaPay incident.",
+        "evidenceOpened": true,
+        "fault": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Replay Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format Control 42QuoWBf…RKGJGvy ✓ Valid format No reference Preview paused. No match can be claimed. ✳ Inspect evidence Remove reference Try on this device",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:45:50.905Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'self'; connect-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'",
+        "title": "Close the Tab | AnomaPay practice",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Close and reopen Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format New session Awaiting reopen Which address will reopen? Only one belongs to the original setup. ✳ Inspect evidence Remove reference Try on this device",
+        "overflowAt": [],
+        "middle": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Pause Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format Changed B 4WasTPp1…MkBNtU1 ✓ Valid format Both formats are valid Check all four public fields. ✳ Inspect evidence Remove reference Try on this device",
+        "final": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Replay Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format Restored A′ 42QuoWBf…RKGJGvy ✓ Valid format Same address on this device Preview only. Sharing stays off. ✳ Inspect evidence Remove reference Try on this device",
+        "changed": true,
+        "evidence": "Close Why was sharing paused? Only the SDK setting changed. Chrome verified the same virtual credential in each fresh document. The authenticator’s PRF input stayed fixed. Compared with A B A′ Authority key Different Same Discovery key Different Same Encryption key Different Same Nullifier commitment Different Same Format Valid Valid A, B and A′ took 52, 45 and 48 ms in this local test. Removing the original still produced an address in 46 ms, with no match verdict. Anoma SDK 2.0.1 · Chrome 159.0.8154.113 Recorded 2026-12-25T10:24:14.757Z Physical device untested. No funds, recovery claim or AnomaPay incident.",
+        "evidenceOpened": true,
+        "fault": "Close the Tab Practice only · Do not send funds I signed in. Can I still receive at the same address? Keep the passkey. Change one setting. See what the Anoma SDK rebuilds. Replay Next step Restart Local replay · Chrome virtual passkey No authentication requested Receiving card Preview only Original A 42QuoWBf…RKGJGvy ✓ Valid format Control 42QuoWBf…RKGJGvy ✓ Valid format No reference Preview paused. No match can be claimed. ✳ Inspect evidence Remove reference Try on this device",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://close-the-tab-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:45:51.684Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 5604422,
+      "expectedDuration": 135,
+      "localSha256": "b829ec856932b8a738bd34f2e1b057fbc7f0ee87f15800ff71b7468fe53b9c61",
+      "remoteSha256": "b829ec856932b8a738bd34f2e1b057fbc7f0ee87f15800ff71b7468fe53b9c61",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 2697,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}

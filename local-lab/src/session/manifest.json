@@ -1,0 +1,14 @@
+{
+  "manifest": {
+    "origin": "https://localhost:4543",
+    "rp": "localhost",
+    "sdk": "2.0.1",
+    "version": "practice/1",
+    "input": "close-the-tab/practice-only/constant",
+    "settings": {
+      "A": "Practice/1/creator",
+      "B": "Practice/2/creator"
+    }
+  },
+  "signature": "rsiK5VKcP+W4TSFwp8dQ8I/jpsX59cqyuWTkFJprCFUXG3yygAo+sjiOL1Z/v02h8BLbTKJtnALZqH5P5IwjCA=="
+}

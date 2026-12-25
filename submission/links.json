@@ -1,1 +1,6 @@
-{"codebase":null,"app":null,"xPost":null,"video":null}
+{
+  "codebase": "https://github.com/openai-lover/close-the-tab",
+  "app": "https://close-the-tab-kyuminkim.vercel.app/",
+  "xPost": null,
+  "video": "https://close-the-tab-kyuminkim.vercel.app/pitch.mp4"
+}

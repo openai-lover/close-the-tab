@@ -1,0 +1,1 @@
+I signed in. Did I get the same address? Close the Tab uses the Anoma SDK and a virtual passkey to test a practice upgrade. Watch two valid addresses disagree, then restore the original setting. No funds involved. https://close-the-tab-kyuminkim.vercel.app/

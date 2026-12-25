@@ -1,0 +1,88 @@
+{
+  "environment": "Chromium virtual authenticator",
+  "device": "CTAP2.1 internal, simulated user verification",
+  "sdk": "2.0.1",
+  "time": "2026-12-25T10:47:38.394Z",
+  "os": "darwin",
+  "arch": "arm64",
+  "physicalAttempts": 0,
+  "physical": "unverified",
+  "participants": 0,
+  "externalRequests": 0,
+  "unexpectedStorageNames": 0,
+  "postCount": 18,
+  "exposedExtensions": 0,
+  "checkpoints": [
+    {
+      "setting": "A",
+      "same": null,
+      "fields": [],
+      "prf": true,
+      "fixedInput": true,
+      "credentialVerified": true,
+      "format": true,
+      "ms": 57
+    },
+    {
+      "setting": "A",
+      "same": true,
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "prf": true,
+      "fixedInput": true,
+      "credentialVerified": true,
+      "format": true,
+      "ms": 53
+    },
+    {
+      "setting": "B",
+      "same": false,
+      "fields": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "prf": true,
+      "fixedInput": true,
+      "credentialVerified": true,
+      "format": true,
+      "ms": 53
+    },
+    {
+      "setting": "A",
+      "same": true,
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "prf": true,
+      "fixedInput": true,
+      "credentialVerified": true,
+      "format": true,
+      "ms": 53
+    },
+    {
+      "setting": "A",
+      "same": null,
+      "fields": [],
+      "prf": true,
+      "fixedInput": true,
+      "credentialVerified": true,
+      "format": true,
+      "ms": 50
+    }
+  ],
+  "browser": "159.0.8154.113",
+  "browserCapability": "Browser PRF capability reported. Device support remains unverified.",
+  "malformed": "Character mutation in comparison address remained unverified",
+  "badRevision": "rejected before challenge",
+  "secondCredential": "New virtual authenticator without PRF. Unknown, no address result.",
+  "outcome": "Virtual A/A/B/A and no reference matched expectations. No physical claim."
+}
