@@ -42,7 +42,9 @@
   "checks": [
     2,
     42,
+    48,
     54,
+    61,
     68,
     134
   ],
@@ -60,7 +62,7 @@
     [
       5,
       8,
-      "Let’s close the tab."
+      "Let\u2019s close the tab."
     ],
     [
       8,
@@ -75,7 +77,7 @@
     [
       18,
       22,
-      "Look at the two addresses. They’re different."
+      "Look at the two addresses. They\u2019re different."
     ],
     [
       22,
@@ -98,19 +100,24 @@
       "I can preview the card. This exercise never sends a payment link."
     ],
     [
-      45.2,
-      50.6,
-      "Try the Anoma software now with a fresh practice input."
+      45.12,
+      49.35,
+      "Try a fresh practice input with the Anoma software."
     ],
     [
-      51,
-      56.7,
-      "All four fields match. Change the setting and none match."
+      49.62,
+      54.35,
+      "We also tested two virtual passkeys in a browser."
     ],
     [
-      57,
-      63.4,
-      "Restore the setting. All four match again, without a real passkey."
+      54.62,
+      58.85,
+      "Switch keys. None of the four fields match."
+    ],
+    [
+      59.12,
+      63.85,
+      "Restore the original key. All four match again."
     ],
     [
       64,
@@ -180,8 +187,22 @@
   ],
   "website": "close-the-tab-kyuminkim.vercel.app",
   "verification": [
-    44.7,
+    44.75,
     64,
-    "Restoring A"
+    "Would you share this card?"
+  ],
+  "changes": [
+    [
+      48.5,
+      "[data-pick=setting]"
+    ],
+    [
+      54,
+      "[data-pick=key]"
+    ],
+    [
+      59,
+      "[data-pick=restore]"
+    ]
   ]
 }

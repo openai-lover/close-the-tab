@@ -1,6 +1,8 @@
 import './common.css'
 import './style.css'
 import {elem,playback} from './replay/player.ts'
+import {inspectSwitch} from './decision/switch.ts'
+import type {Scenario} from './anoma/practice.ts'
 import run from '../evidence/address-match.json'
 import {decide} from './decision/index.ts'
 const [a,b,c]=run.rows
@@ -16,7 +18,7 @@ ${['Authority key','Discovery key','Encryption key','Nullifier commitment'].map(
 <small>Anoma SDK ${run.sdk} · Chrome ${run.browser}<br>Recorded ${run.time}<br>Physical device untested. No funds, recovery claim or AnomaPay incident.</small>`
 elem('[data-evidence]').addEventListener('click',()=>elem('#proof').innerHTML=proof())
 elem('[data-device]').onclick=()=>{
- elem('#proof').innerHTML='<h2>Try on this device</h2><p>Run the dedicated local HTTPS practice server in the repository. Use a new practice passkey only.</p><p><code>npm run build &amp;&amp; npm run practice</code></p><p>Open the pinned practice origin, register, then rebuild A, B and A in fresh sessions. Never send funds. Unsupported passkeys leave this check unverified.</p>'
+ elem('#proof').innerHTML='<h2>Optional device practice</h2><p>This site cannot open a passkey prompt. For an isolated lab, follow the <a href="https://github.com/openai-lover/close-the-tab/blob/main/local-lab/README.md" rel="noreferrer" target="_blank">supervised localhost guide ↗</a> on a test device with sync off and a trusted local TLS certificate.</p><p>In the repository’s <code>local-lab</code> folder, build the lab first. With the operator’s consent, run <code>npm run practice -- --enable-local-practice</code>.</p><p>Use only a disposable practice key. Stop at any certificate warning or personal-account prompt. Never send funds. Physical passkeys remain untested.</p>'
  document.querySelector('dialog')!.showModal()
 }
 playback([0,8,13,18,27,32,37],(i,fault)=>{
@@ -48,17 +50,38 @@ async function experiment(){
  report.textContent='Rebuilding four receiving addresses locally…'
  if(!lab.open)lab.showModal()
  try {
-   const {practice}=await import('./anoma/practice.ts')
-   const {labels,counts,ms}=await practice()
+
+   const {trial,preview}=await import('./anoma/practice.ts')
+   const result=await trial()
+   const recorded=inspectSwitch()
+   const choices:[Scenario,string][]=[['repeat','Original'],['setting','Change setting'],['key','Swap key'],['restore','Restore'],['missing','No reference']]
    report.innerHTML=`<div data-verify-result data-state="measured">
-    <h2>Valid address. Different recipient keys.</h2>
-    <p>One fresh synthetic input, four SDK runs. Only the application setting changes.</p>
-    <div class="baseline">Original A <code></code></div>
-    <table><thead><tr><th>Setting</th><th>Valid address</th><th>Fields matching A</th></tr></thead>
-    <tbody>${['Repeat A','Change to B','Restore A'].map((label,i)=>'<tr><td>'+label+'</td><td><code></code></td><td><strong>'+counts[i]+' / 4</strong></td></tr>').join('')}</tbody></table>
-    <p class="verdict">Restoring A reproduces every public field.</p>
-    <small>Computed here in ${ms} ms · Simulated PRF output. No passkey, payment or recovery test.</small></div>`
-   report.querySelectorAll('code').forEach((node,i)=>node.textContent=labels[i])
+    <h2>Would you share this card?</h2>
+    <p>Try two synthetic keys. Every address passes the format check.</p>
+    <div class="choices">${choices.map(([id,label])=>'<button data-pick="'+id+'">'+label+'</button>').join('')}</div>
+    <div class="card-result">
+      <div><span>Reference</span><code data-reference></code></div>
+      <div><span>Candidate</span><code data-candidate></code></div>
+      <div><strong data-verdict></strong><b data-count></b></div>
+    </div>
+    <small>Five SDK runs here in ${result.ms} ms · Simulated PRF outputs · No payment</small>
+    <div class="recorded"><b>Separate test · Two virtual passkeys</b>
+      <p>With setting A, swapping keys matched ${recorded.changed}/4 fields. Returning to the first matched ${recorded.restored}/4.</p>
+      <strong>${recorded.checks} sign-ins checked · ${recorded.blocked} replays blocked</strong>
+      <span>No physical device or user study.</span>
+    </div></div>`
+   const buttons=Array.from(report.querySelectorAll<HTMLButtonElement>('[data-pick]'))
+   const choose=(s:Scenario)=>{
+     const selected=preview(result,s)
+     elem('[data-reference]').textContent=s==='missing'?'Unavailable':result.original
+     elem('[data-candidate]').textContent=selected.label
+     elem('[data-verdict]').textContent=selected.verdict
+     elem('[data-count]').textContent=selected.matches===null?'Unknown':selected.matches+' / 4 fields'
+     elem('.card-result').classList.toggle('declined',!selected.allow)
+     for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.pick===s))
+   }
+   buttons.forEach((button,i)=>button.onclick=()=>choose(choices[i][0]))
+   choose('repeat')
  } catch {
    report.innerHTML='<p data-verify-result data-state="inconclusive">Comparison incomplete. No receiving address verified. Check WebAssembly support and try again.</p>'
  } finally {again.disabled=false}

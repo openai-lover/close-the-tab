@@ -1,8 +1,12 @@
 # Close the Tab
 
+## Current browser check
+
+Run Anoma SDK derives addresses from two fresh practice inputs. Change the setting or swap keys and all four receiving fields change. Restore both to match. In a separate browser test, two virtual credentials completed eight sign-ins. Eight replay attempts failed. No physical device, real payment or user study was involved.
+
 ## Judge walkthrough · 26 December 2026
 
-Run Anoma SDK creates a fresh synthetic input on this device. Four public fields match, zero match after a settings change, and four match again after restoration. A separate browser test used a virtual authenticator. This is a practice exercise. No real passkey or payment is required.
+**Run Anoma SDK** creates two synthetic inputs in the browser. A different setting or a different key can produce a valid address with zero matching fields. Restore both to match all four. A separate local Chrome run checked eight virtual sign-ins and blocked all eight replays. The public site requests no passkey or payment.
 
 [Open the interactive check](https://close-the-tab-kyuminkim.vercel.app/) · [Watch the new pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -15,7 +19,7 @@ Run Anoma SDK creates a fresh synthetic input on this device. Four public fields
 1. Select **Close and reopen**. Follow one virtual passkey across new browser documents.
 2. Compare two valid addresses. Only the practice setting passed to Anoma changes.
 3. Watch the original setting restore all four fields. Inspect evidence, then remove the reference.
-4. Select **Run Anoma SDK** to create a fresh synthetic input and compare addresses directly on this browser.
+4. Select **Run Anoma SDK** to compare synthetic inputs in your browser. Select **Swap key**, **Restore**, then **No reference**.
 
 
 ## Reproduce
@@ -53,27 +57,28 @@ The optional [isolated lab](local-lab/README.md) repeats the original setting in
 
 The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
 
-## Run a fresh comparison in the public browser
+## Two separate tests
 
-Select **Run Anoma SDK** on the first screen. The browser loads the same SDK
-and ARM WebAssembly as the isolated practice app. It draws a new 32-byte
-synthetic PRF result, then rebuilds A, A, B and A with this single input.
-The control repeats A before the application setting changes. Every address
-must pass SDK parsing, extraction and re-encoding. The comparison uses the
-full address and all four underlying public fields. Only abbreviated labels,
-matching-field counts and local runtime reach the report. A second run draws
-fresh random bytes. No user authentication or wallet is involved. The input
-array is cleared in a finally block. No application storage or outbound
-credential transport is used.
+### Compare two inputs here
 
-This test measures SDK behavior under an intentional settings change. It
-does not measure physical passkey reliability or establish an incident in
-AnomaPay. The original **Close and reopen** button still plays the separate
-virtual WebAuthn recording. See [browser experiment](src/anoma/practice.ts)
-and the final test in [keys.test.ts](tests/keys.test.ts).
+Select **Run Anoma SDK**. The [browser exercise](src/anoma/practice.ts) generates two random 32-byte stand-ins for passkey PRF outputs. It runs the Anoma SDK and ARM WebAssembly five times. Each address must pass canonical decoding and re-encoding. The decision uses the complete address and all four public fields. Only shortened labels, comparison results and elapsed time reach the dialog. The input arrays are cleared after the test.
 
-On 26 December 2026 two local Chrome checks of the production bundle returned
-4, 0 and 4 matching fields. The SDK sequence took 48 ms at 1440×720 and
-20 ms at 390×844, one run per viewport after loading the module. Both
-viewports used desktop Chrome with external requests blocked. These samples
-exclude network loading and any human or hardware authentication time.
+| Action | Key and setting | Fields matching the first address | Preview |
+| --- | --- | ---: | --- |
+| Original | First, A repeated | 4 | Available |
+| Change setting | First, B | 0 | Held |
+| Swap key | Second, A | 0 | Held |
+| Restore | First, A | 4 | Available |
+| No reference | Original comparison removed | Unknown | Held |
+
+These are local checks. The interface never shares a link. The setting change is intentional. This does not document an AnomaPay incident or prove account recovery. The earlier four-call SDK experiment used a single synthetic input and recorded 48 ms at 1440×720 and 20 ms at 390×844. Those times do not measure the new five-call exercise.
+
+### Reproduce the two-credential WebAuthn check
+
+After installing dependencies and building, run `node scripts/switch.mjs` with Chrome and OpenSSL installed. The [runner](scripts/switch.mjs) creates a temporary profile and enables a virtual CTAP2.1 authenticator before opening a loopback test server. The test page blocks external requests. No physical authenticator is selected. No account, payment or real-world recipient is used.
+
+The [recording](evidence/public/credential-switch.json) from 26 December uses two virtual credentials. After creating a baseline, it performs seven comparisons in new documents. Keeping setting A and switching to the second credential twice produces zero matching fields both times. Switching back to the first restores all four. Removing the reference leaves the verdict unknown.
+
+The browser sent eight assertions to the local verifier with client extension results removed. After each successful verification the runner repeated that same request. All eight repetitions received a rejection. This checks the local verifier’s one-use challenge policy. The original and repeated assertions remain inside the isolated test. The optional `--record` replaces the aggregate file only after the counters pass. The [public checker](src/decision/switch.ts) validates that summary for consistency. It cannot independently attest to a passkey.
+
+For a supervised physical-device test, use the separate [local lab](local-lab/README.md) with dedicated trusted TLS and informed consent. The root test server uses a temporary automation certificate. Do not bypass a warning to try a physical key. No physical-device trial or participant study has been performed.

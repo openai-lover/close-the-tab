@@ -18,11 +18,13 @@
 
 00:00:37  I can preview the card. This exercise never sends a payment link.
 
-00:00:45  Try the Anoma software now with a fresh practice input.
+00:00:45  Try a fresh practice input with the Anoma software.
 
-00:00:51  All four fields match. Change the setting and none match.
+00:00:49  We also tested two virtual passkeys in a browser.
 
-00:00:57  Restore the setting. All four match again, without a real passkey.
+00:00:54  Switch keys. None of the four fields match.
+
+00:00:59  Restore the original key. All four match again.
 
 00:01:04  Each attempt began in a fresh document.
 

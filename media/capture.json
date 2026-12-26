@@ -7,11 +7,11 @@
   "duration": 135,
   "sourceFrames": 271,
   "verification": {
-    "start": 44.7,
+    "start": 44.75,
     "end": 64,
-    "measuredClickMs": 203,
-    "text": "Valid address. Different recipient keys.\n\nOne fresh synthetic input, four SDK runs. Only the application setting changes.\n\nOriginal A\n3URei4qi…fEVqX3C\nSetting\tValid address\tFields matching A\nRepeat A\t3URei4qi…fEVqX3C\t4 / 4\nChange to B\t4VAB6tgy…kdQd52D\t0 / 4\nRestore A\t3URei4qi…fEVqX3C\t4 / 4\n\nRestoring A reproduces every public field.\n\nComputed here in 49 ms · Simulated PRF output. No passkey, payment or recovery test.",
-    "second": "",
+    "measuredClickMs": 112,
+    "text": "Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
+    "second": " · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4pdZGa73…tksLmex\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n32C8EFjn…HTcAeZj\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",

@@ -1,5 +1,5 @@
 # Close the Tab
 
-Run Anoma SDK creates a fresh synthetic input on this device. Four public fields match, zero match after a settings change, and four match again after restoration. A separate browser test used a virtual authenticator. This is a practice exercise. No real passkey or payment is required.
+Run Anoma SDK derives addresses from two fresh practice inputs. Change the setting or swap keys and all four receiving fields change. Restore both to match. In a separate browser test, two virtual credentials completed eight sign-ins. Eight replay attempts failed. No physical device, real payment or user study was involved.
 
 [Interactive check](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Browser result](../media/capture.json) · [Release manifest](../deployments/walkthrough.json)

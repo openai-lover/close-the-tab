@@ -14,3 +14,14 @@ body{background:#fcf6e8;color:#122947;width:min(1140px,91%);margin:auto;min-heig
 .lab tr:nth-child(2) td{color:#943925;background:#ffede1}
 .lab .verdict{color:#11604b;font-weight:600}.lab [data-repeat]{background:#122947;color:white}
 @media(max-width:540px){.lab{padding:15px}.lab h2{font-size:26px}.lab td,.lab th{font-size:12px}.lab td code{font-size:11px}.lab small{font-size:12px;max-width:71%}.lab .baseline{font-size:14px}}
+.lab h2{margin-bottom:13px}.lab small{display:block;letter-spacing:.01em;font-size:13px}
+.choices{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.choices button{font-size:14px;min-height:40px;padding:7px 10px}
+.choices [aria-pressed=true]{color:white;background:#122947;border-color:#122947}
+.card-result{padding:12px 16px;color:#145345;background:#e4f2ea;border-radius:6px;font-size:16px}
+.card-result.declined{color:#872f22;background:#f9e5d9}
+.card-result>div{display:flex;justify-content:space-between;align-items:center;gap:5px;padding:2px}
+.card-result>div:last-child{margin-top:8px;padding-top:9px;border-top:1px solid #0002}
+.card-result code{font-weight:600}.recorded{padding:15px 17px;background:#f3ecde;border-left:3px solid #b9935e;margin:15px 0}
+.recorded strong,.recorded b{display:block}.recorded p{margin:6px 0}.recorded span{display:block;font-size:13px;margin-top:3px}
+@media(max-width:540px){.lab small{font-size:12px;max-width:none}.lab>small{max-width:65%}.choices button{font-size:13px;padding:5px 8px}.card-result{font-size:14px;padding:10px}.card-result b{white-space:nowrap}.recorded{padding:12px}}
