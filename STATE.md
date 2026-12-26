@@ -2,7 +2,7 @@
 
 2026-12-25 UTC · AnomaPay · KYUMIN KIM
 
-[Website](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136418996891402544) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+[Website](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671097450054141) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 The [HackQuest project](https://www.hackquest.io/ko/projects/Close-the-Tab) received a submission success message for AnomaPay. The BNB Privacy Hackathon dashboard listed this entry. The saved four URLs and both track selections matched on reopening. Judging eligibility and prize results are separate.
 

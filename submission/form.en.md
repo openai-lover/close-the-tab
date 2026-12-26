@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/close-the-tab
 
 App website URL — https://close-the-tab-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136418996891402544
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136671097450054141
 
 Video pitch URL — https://close-the-tab-kyuminkim.vercel.app/pitch.mp4
 
