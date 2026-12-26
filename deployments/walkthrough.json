@@ -1,26 +1,30 @@
 {
-  "previousRevision": "5781c12273441f106c7efb8057612c41c1aff75b",
-  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 14,
+  "previousRevision": "4333571378084a9745cecac7caae16c3541f781c",
+  "scope": "The site archive includes additional opt-in trials. The movie and captured playback document the preceding version. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "tests": 16,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "9dc139baecdc2c7029ac814c6167346e6e57362d39f2e0f790c2da0df4d10a56",
+    "deployments/web.tar.gz": "c33dd4eb73b62f82c72a398540f976144df24c27217ee6c1720e9d2d09b589c3",
     "media/pitch.mp4": "787f7ca0effffee60b973f17d07e66b2b6ff04923c0a6a40c864930e6e79aae8",
     "media/captions.en.srt": "22a1e5ce0b06f9f9f1583daa6d71f2d17108e8987cbe227380ec4fd973f201b8",
     "media/thumbnail.png": "7eb62d40f5a04447df567ba31490c477b94ed3488d370bf47b39711b87849a0f"
   },
   "assets": {
-    "assets/address-Xe6v08Ej.js": "2800366b9b7fdca41a6db3feef5851b34a6728422df4a5bef7841ea38f9f5693",
+    "assets/address-Blo_6mhH.js": "f7b806f4562e03e7812bb5be42863ed84ebb4d4dfe8bdbf54c1d22ea7574ab66",
     "assets/common-DxBNRrRx.js": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0",
     "assets/common-eTPYoVhE.css": "def6ac6a106424924fe17ecb35c8cc6fd325cd07fce5c2e6c9c199ed07125408",
-    "assets/index-BAHJw8vT.js": "e429a1d94d026f39b3a5e180d31167aed65e3a54884c983b07a558ff52743749",
+    "assets/device-C5mRVhDV.js": "b4fa20c0141775017533410611fd38e6c398393b587e4df21e4a6876f1ba2808",
+    "assets/device-IjWf4vg0.css": "c446810886c3c30ddc7698b668bb9870d943348438b7907cbf45cc4c93a03e33",
+    "assets/index-CznxM7wS.js": "47dc14fc2eb3ddf46d4eff973f8dcc09b79dff72c5a61f8187955923c936d1c5",
     "assets/index-J3YqopPx.css": "8a8bf8cdee7655e01c4506a0c659a5d01362df11bbe23e31c4bb6908d5dcc89d",
     "assets/index_bg-Weirz-tA.wasm": "277f561fe2674b82ee69254e62dad043d8cab6363ccec2e31acfcd6f84215631",
-    "assets/practice-D4qeld67.js": "bfac91e9abf61635fbaffca48de04c4b4392832b862a863e4b646b9e19721193",
-    "assets/practice-Xp50v7bm.js": "40b5ec5649715196bd70c0636d8c0ed75d9e18a7fbaee6c8abc34ae1c19d5002",
+    "assets/manifest-1se9LiPo.js": "ee8b0523e59143575626e7fa3694da609a2815966ebf88ff17a79f229c3b1a4c",
+    "assets/practice-BP82AT7Q.js": "82518c93c1a2ae5e5d4af812995c6c98e3172c68f5d51b0e8f16d4df1ac97303",
+    "assets/practice-Bj6xeAX3.js": "5b68b7e4b69651dadb502d821f50501ef6e599977fa61185ea090540ea58944c",
     "assets/practice-hLWa7aeQ.css": "ea74e3751ff73a5f5c1302347e2fd31c741f9e61904aa61c164e6476c18b9ced",
-    "index.html": "6c5ef487853db001319486b3e06cdefde6d86ed291fb6d06ea02a02a419aa585",
-    "practice.html": "0c4ea810ccf82af9283f2a2f51f65f4bc5d569596bd532973b3b368e79a92004"
+    "device.html": "6da1f6eb46733fddb3083e7245d9d518559931595a154e912b694cc5262950ac",
+    "index.html": "69a04fec7a399cf77e518c9c15e18fb41a213a722ad41ed9d2481dc04f6d3714",
+    "practice.html": "8e2f5b2acda15f3465c5b72155499b4ce4e078445452cd2bbc93fb1b26eae86f"
   },
   "duration": 135,
   "verification": {

@@ -18,7 +18,7 @@ ${['Authority key','Discovery key','Encryption key','Nullifier commitment'].map(
 <small>Anoma SDK ${run.sdk} · Chrome ${run.browser}<br>Recorded ${run.time}<br>Physical device untested. No funds, recovery claim or AnomaPay incident.</small>`
 elem('[data-evidence]').addEventListener('click',()=>elem('#proof').innerHTML=proof())
 elem('[data-device]').onclick=()=>{
- elem('#proof').innerHTML='<h2>Optional device practice</h2><p>This site cannot open a passkey prompt. For an isolated lab, follow the <a href="https://github.com/openai-lover/close-the-tab/blob/main/local-lab/README.md" rel="noreferrer" target="_blank">supervised localhost guide ↗</a> on a test device with sync off and a trusted local TLS certificate.</p><p>In the repository’s <code>local-lab</code> folder, build the lab first. With the operator’s consent, run <code>npm run practice -- --enable-local-practice</code>.</p><p>Use only a disposable practice key. Stop at any certificate warning or personal-account prompt. Never send funds. Physical passkeys remain untested.</p>'
+ elem('#proof').innerHTML='<h2>Optional device practice</h2><p><a href="./device.html">Start the device trial ↗</a> to compare A, A, B and restored A with the Anoma SDK. Only use a fresh practice passkey. Each stage requires a separate approval.</p><p>Your passkey manager may sync the test entry. Remove it separately when done. The address and authentication results stay in this tab. No payment or account recovery is involved.</p>'
  document.querySelector('dialog')!.showModal()
 }
 playback([0,8,13,18,27,32,37],(i,fault)=>{

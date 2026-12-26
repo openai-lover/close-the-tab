@@ -1,0 +1,14 @@
+{
+  "manifest": {
+    "origin": "https://close-the-tab-kyuminkim.vercel.app",
+    "rp": "close-the-tab-kyuminkim.vercel.app",
+    "sdk": "2.0.1",
+    "version": "device/1",
+    "input": "close-the-tab/practice-only/constant",
+    "settings": {
+      "A": "Practice/1/creator",
+      "B": "Practice/2/creator"
+    }
+  },
+  "signature": "nEit7bjJXcIsI4nmzeJH4KvYApuhACucdOZlog+7sfv+A0FHdx/k7ZEhSjdS7iKtK8wCGAipVnCxaflkW8V2Cg=="
+}

@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-26T11:46:38.393Z",
+  "mode": "intercepted static build",
+  "authenticator": "Chrome virtual CTAP 2.1",
+  "physical": false,
+  "participants": 0,
+  "browser": "159.0.8154.113",
+  "networkWrites": 0,
+  "otherOrigins": 0,
+  "cancellation": "simulated NotAllowedError, no row recorded",
+  "signIns": [
+    "Original A\nValid · Saved",
+    "Repeat A\nSame · 4/4",
+    "Change to B\nDifferent · 0/4",
+    "Restore A\nSame · 4/4",
+    "Without reference\nNo reference"
+  ],
+  "registration": true,
+  "unsupported": "paused"
+}

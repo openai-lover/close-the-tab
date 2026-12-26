@@ -1,4 +1,12 @@
 # Close the Tab
+## Optional device trial
+
+[Try on this device](https://close-the-tab-kyuminkim.vercel.app/device.html). Use the live HTTPS origin in one tab. Create a new practice passkey only if you want to test this device. Use it five times, approving each prompt yourself. Each observation runs in a fresh document with a new challenge. Checks cover the reference, repeat, setting change, restoration and missing reference. Cancellation, missing PRF output and an invalid session stay unverified. Always clear the trial and remove only the newly created practice passkey in the device's passkey manager. Passkeys may sync.
+
+The page uses SimpleWebAuthn locally for the origin, RP, challenge, signature and user verification checks. It requests no existing account or seed. No passkey response or PRF output is sent to a server. This is a single-browser comparison, not remote attestation. A local user can change their own session state. The hosting provider still serves static files. The tab retains a public credential reference, a public comparison address until restoration, a counter and redacted decisions. The trial expires after 30 minutes. Expiration does not delete the passkey.
+
+Run `node scripts/device-test.mjs` after building to exercise an intercepted copy with a Chrome virtual authenticator. Add `--live` to check the deployed HTTPS version in a fresh Chrome profile with the same virtual controls. Never count this as a physical device test or a participant.
+
 
 ## Current browser check
 
@@ -6,7 +14,7 @@ Run Anoma SDK derives addresses from two fresh practice inputs. Change the setti
 
 ## Judge walkthrough · 26 December 2026
 
-**Run Anoma SDK** creates two synthetic inputs in the browser. A different setting or a different key can produce a valid address with zero matching fields. Restore both to match all four. A separate local Chrome run checked eight virtual sign-ins and blocked all eight replays. The public site requests no passkey or payment.
+**Run Anoma SDK** creates two synthetic inputs in the browser. A different setting or a different key can produce a valid address with zero matching fields. Restore both to match all four. A separate local Chrome run checked eight virtual sign-ins and blocked all eight replays. The public replay requests no passkey or payment. A separate, opt-in device page supports a new practice credential.
 
 [Open the interactive check](https://close-the-tab-kyuminkim.vercel.app/) · [Watch the new pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
