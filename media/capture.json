@@ -6,6 +6,14 @@
   ],
   "duration": 135,
   "sourceFrames": 271,
+  "verification": {
+    "start": 44.7,
+    "end": 64,
+    "measuredClickMs": 203,
+    "text": "Valid address. Different recipient keys.\n\nOne fresh synthetic input, four SDK runs. Only the application setting changes.\n\nOriginal A\n3URei4qi…fEVqX3C\nSetting\tValid address\tFields matching A\nRepeat A\t3URei4qi…fEVqX3C\t4 / 4\nChange to B\t4VAB6tgy…kdQd52D\t0 / 4\nRestore A\t3URei4qi…fEVqX3C\t4 / 4\n\nRestoring A reproduces every public field.\n\nComputed here in 49 ms · Simulated PRF output. No passkey, payment or recovery test.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
   "replayHz": 2,
   "actions": [

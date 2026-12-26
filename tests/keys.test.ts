@@ -32,3 +32,14 @@ for(const [name,props] of Object.entries({credential:{credential:false},session:
  assert.equal(decide(rows,run.environment).status,'rejected')
  })
 }
+
+import {practice} from '../src/anoma/practice.ts'
+test('browser practice varies the input between runs, holds it fixed within a run and exports only short labels',async()=>{
+ const a=await practice(), b=await practice()
+ assert.deepEqual(a.counts,[4,0,4])
+ assert.deepEqual(b.counts,[4,0,4])
+ assert.equal(a.labels[0],a.labels[3])
+ assert.notEqual(a.labels[0],b.labels[0])
+ assert.ok(a.labels.every(x=>x.length===16 && x.includes('…')))
+ assert.deepEqual(Object.keys(a),['labels','counts','ms'])
+})

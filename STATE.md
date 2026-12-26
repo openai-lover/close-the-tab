@@ -1,5 +1,13 @@
 # SUBMITTED · Close the Tab
 
+## Judge walkthrough · 26 December 2026
+
+Run Anoma SDK creates a fresh synthetic input on this device. Four public fields match, zero match after a settings change, and four match again after restoration. A separate browser test used a virtual authenticator. This is a practice exercise. No real passkey or payment is required.
+
+[Open the interactive check](https://close-the-tab-kyuminkim.vercel.app/) · [Watch the new pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
+## Previous submission record
+
 2026-12-25 UTC · AnomaPay · KYUMIN KIM
 
 [Website](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671097450054141) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)

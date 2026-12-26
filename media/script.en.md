@@ -18,11 +18,11 @@
 
 00:00:37  I can preview the card. This exercise never sends a payment link.
 
-00:00:45  Here’s the evidence from Chrome, using a virtual authenticator.
+00:00:45  Try the Anoma software now with a fresh practice input.
 
-00:00:51  We registered a practice passkey and verified the sign-in.
+00:00:51  All four fields match. Change the setting and none match.
 
-00:00:57  The Anoma software used a private result to derive the receiving keys.
+00:00:57  Restore the setting. All four match again, without a real passkey.
 
 00:01:04  Each attempt began in a fresh document.
 

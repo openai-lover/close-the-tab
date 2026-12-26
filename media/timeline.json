@@ -38,13 +38,12 @@
       "[data-fault]"
     ]
   ],
-  "thumb": 20,
+  "thumb": 54,
   "checks": [
     2,
-    20,
-    40,
-    62,
-    92,
+    42,
+    54,
+    68,
     134
   ],
   "viewport": [
@@ -99,19 +98,19 @@
       "I can preview the card. This exercise never sends a payment link."
     ],
     [
-      45,
-      51,
-      "Here’s the evidence from Chrome, using a virtual authenticator."
+      45.2,
+      50.6,
+      "Try the Anoma software now with a fresh practice input."
     ],
     [
       51,
-      57,
-      "We registered a practice passkey and verified the sign-in."
+      56.7,
+      "All four fields match. Change the setting and none match."
     ],
     [
       57,
-      64,
-      "The Anoma software used a private result to derive the receiving keys."
+      63.4,
+      "Restore the setting. All four match again, without a real passkey."
     ],
     [
       64,
@@ -179,5 +178,10 @@
       "Can you recreate the same address?"
     ]
   ],
-  "website": "close-the-tab-kyuminkim.vercel.app"
+  "website": "close-the-tab-kyuminkim.vercel.app",
+  "verification": [
+    44.7,
+    64,
+    "Restoring A"
+  ]
 }

@@ -33,3 +33,35 @@ playback([0,8,13,18,27,32,37],(i,fault)=>{
  'The original stays here for comparison.','Only the practice setting changed.','Check all four public fields.','Preview paused. All four fields changed.','Fresh document, same passkey.','All four public fields match.','Preview only. Sharing stays off.'
  ][i]??'Only one belongs to the original setup.')
 },'Close and reopen')
+
+const lab=document.createElement('dialog')
+lab.className='lab'
+lab.setAttribute('aria-label','Anoma SDK comparison')
+lab.innerHTML='<button data-verify-close>Close ×</button><small>Anoma SDK 2.0.1 · Browser experiment</small><div id="lab-report" aria-live="polite"></div><button data-repeat>Try a fresh input ↻</button>'
+document.body.append(lab)
+const again=lab.querySelector<HTMLButtonElement>('[data-repeat]')!
+lab.querySelector('button')!.onclick=()=>lab.close()
+async function experiment(){
+ const report=elem('#lab-report')
+ if(again.disabled)return
+ again.disabled=true
+ report.textContent='Rebuilding four receiving addresses locally…'
+ if(!lab.open)lab.showModal()
+ try {
+   const {practice}=await import('./anoma/practice.ts')
+   const {labels,counts,ms}=await practice()
+   report.innerHTML=`<div data-verify-result data-state="measured">
+    <h2>Valid address. Different recipient keys.</h2>
+    <p>One fresh synthetic input, four SDK runs. Only the application setting changes.</p>
+    <div class="baseline">Original A <code></code></div>
+    <table><thead><tr><th>Setting</th><th>Valid address</th><th>Fields matching A</th></tr></thead>
+    <tbody>${['Repeat A','Change to B','Restore A'].map((label,i)=>'<tr><td>'+label+'</td><td><code></code></td><td><strong>'+counts[i]+' / 4</strong></td></tr>').join('')}</tbody></table>
+    <p class="verdict">Restoring A reproduces every public field.</p>
+    <small>Computed here in ${ms} ms · Simulated PRF output. No passkey, payment or recovery test.</small></div>`
+   report.querySelectorAll('code').forEach((node,i)=>node.textContent=labels[i])
+ } catch {
+   report.innerHTML='<p data-verify-result data-state="inconclusive">Comparison incomplete. No receiving address verified. Check WebAssembly support and try again.</p>'
+ } finally {again.disabled=false}
+}
+elem('[data-verify-now]').onclick=experiment
+again.onclick=experiment

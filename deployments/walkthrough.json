@@ -1,0 +1,34 @@
+{
+  "previousRevision": "8e9b4d64877321dd2888911366238c036b9bca2f",
+  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "tests": 12,
+  "version": "2026-12-26",
+  "sourceFiles": {
+    "deployments/web.tar.gz": "a34a8415625e8c77ffcfe7dd41db151c00161a7aa9460a7ccfc0b1527db573ff",
+    "media/pitch.mp4": "5d67c2d0fe5f905d519f74618863a2d70af70bb3e7f0c3f9aeebcbf6b0ff75d7",
+    "media/captions.en.srt": "1b861ce5abb4fd1442b7d676b7ace0027eaec26ffae267619f3d402722bbadaa",
+    "media/thumbnail.png": "b7439de549c7ee94ec52ec02f414fd84f633d8b4458e10b2cf273ba78c3b3efd"
+  },
+  "assets": {
+    "assets/address-Xe6v08Ej.js": "2800366b9b7fdca41a6db3feef5851b34a6728422df4a5bef7841ea38f9f5693",
+    "assets/common-DxBNRrRx.js": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0",
+    "assets/common-eTPYoVhE.css": "def6ac6a106424924fe17ecb35c8cc6fd325cd07fce5c2e6c9c199ed07125408",
+    "assets/index-Ca2ZCFVU.css": "261a9676812f9aa312a714aa99b23b3d8cba07278ec85a7fe2e15006efbd40ab",
+    "assets/index-Di8kSqYA.js": "aa9a233170077cdf325d677d46e373eb93a1f726a4d462402f7fb7902bca100d",
+    "assets/index_bg-Weirz-tA.wasm": "277f561fe2674b82ee69254e62dad043d8cab6363ccec2e31acfcd6f84215631",
+    "assets/practice-DurHUp8n.js": "f18cdd72f3759b9a7ff843afd8ee50ddc3cb2a862484795602ddc647805eab44",
+    "assets/practice-Xp50v7bm.js": "40b5ec5649715196bd70c0636d8c0ed75d9e18a7fbaee6c8abc34ae1c19d5002",
+    "assets/practice-hLWa7aeQ.css": "ea74e3751ff73a5f5c1302347e2fd31c741f9e61904aa61c164e6476c18b9ced",
+    "index.html": "f99825209800a30bc09d276a0c9051c6347e691bfb8b2b1f605f18759ebb83de",
+    "practice.html": "0c4ea810ccf82af9283f2a2f51f65f4bc5d569596bd532973b3b368e79a92004"
+  },
+  "duration": 135,
+  "verification": {
+    "start": 44.7,
+    "end": 64,
+    "measuredClickMs": 203,
+    "text": "Valid address. Different recipient keys.\n\nOne fresh synthetic input, four SDK runs. Only the application setting changes.\n\nOriginal A\n3URei4qi…fEVqX3C\nSetting\tValid address\tFields matching A\nRepeat A\t3URei4qi…fEVqX3C\t4 / 4\nChange to B\t4VAB6tgy…kdQd52D\t0 / 4\nRestore A\t3URei4qi…fEVqX3C\t4 / 4\n\nRestoring A reproduces every public field.\n\nComputed here in 49 ms · Simulated PRF output. No passkey, payment or recovery test.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  }
+}

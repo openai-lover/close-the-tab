@@ -42,19 +42,19 @@ I can preview the card. This
 exercise never sends a payment link.
 
 10
-00:00:45,000 --> 00:00:51,000
-Here’s the evidence from Chrome,
-using a virtual authenticator.
+00:00:45,200 --> 00:00:50,600
+Try the Anoma software now
+with a fresh practice input.
 
 11
-00:00:51,000 --> 00:00:57,000
-We registered a practice passkey
-and verified the sign-in.
+00:00:51,000 --> 00:00:56,700
+All four fields match. Change
+the setting and none match.
 
 12
-00:00:57,000 --> 00:01:04,000
-The Anoma software used a private
-result to derive the receiving keys.
+00:00:57,000 --> 00:01:03,400
+Restore the setting. All four match
+again, without a real passkey.
 
 13
 00:01:04,000 --> 00:01:09,000
