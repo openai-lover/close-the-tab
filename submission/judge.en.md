@@ -1,5 +1,9 @@
 # Close the Tab
 
-Run Anoma SDK derives addresses from two fresh practice inputs. Change the setting or swap keys and all four receiving fields change. Restore both to match. In a separate browser test, two virtual credentials completed eight sign-ins. Eight replay attempts failed. No physical device, real payment or user study was involved.
+A successful sign-in can still produce the wrong receiving address. Close the Tab checks an AnomaPay address before you share a payment link.
 
-[Interactive check](https://close-the-tab-kyuminkim.vercel.app/) · [Pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Browser result](../media/capture.json) · [Release manifest](../deployments/walkthrough.json)
+Open the envelope. Choose Try Anoma SDK, change one setting, then restore it.
+
+The browser derives addresses with the Anoma SDK using fresh practice inputs. A separate virtual authenticator test completed eight sign-ins and rejected eight replay attempts. This is a practice flow. No physical authenticator, user study or real payment was involved.
+
+[Try the app](https://close-the-tab-kyuminkim.vercel.app/) · [Watch the walkthrough](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Review the evidence](../README.md) · [Inspect the recording](../media/capture.json)
