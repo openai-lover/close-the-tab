@@ -18,10 +18,13 @@ ${['Authority key','Discovery key','Encryption key','Nullifier commitment'].map(
 <small>Anoma SDK ${run.sdk} · Chrome ${run.browser}<br>Recorded ${run.time}<br>Physical device untested. No funds, recovery claim or AnomaPay incident.</small>`
 elem('[data-evidence]').addEventListener('click',()=>elem('#proof').innerHTML=proof())
 elem('[data-device]').onclick=()=>{
+ if(elem('[data-run]').textContent==='Pause')elem('[data-run]').click()
  elem('#proof').innerHTML='<h2>Optional device practice</h2><p><a href="./device.html">Start the device trial ↗</a> to compare A, A, B and restored A with the Anoma SDK. Only use a fresh practice passkey. Each stage requires a separate approval.</p><p>Your passkey manager may sync the test entry. Remove it separately when done. The address and authentication results stay in this tab. No payment or account recovery is involved.</p>'
  document.querySelector('dialog')!.showModal()
 }
 playback([0,8,13,18,27,32,37],(i,fault)=>{
+ document.body.dataset.session=i===0&&!fault?'closed':i<0&&!fault?'initial':'open'
+ elem('.seal').setAttribute('aria-label',i>=6||fault?'Restart practice':i===0?'Reopen receiving card':'Turn receiving card')
  const restoring=i>=4, candidate=restoring?c:b, hasResult=i>=2&&i!==4
  const warning=fault||!approved, different=i===3&&!warning
  elem('article').className=warning?'missing':different?'shift':i>=5?'match':''
@@ -30,10 +33,10 @@ playback([0,8,13,18,27,32,37],(i,fault)=>{
  write('valid',hasResult||warning?'✓ Valid format':i===1?'Same passkey':'')
  write('result',!approved?'Unverified':fault?'No reference':[
  'First session closed','Same passkey accepted','Both formats are valid','Different receiving address','Restoring the original setting','Same address on this device','Same address on this device'
- ][i]??'Which address will reopen?')
+ ][i]??'Change one setting in Anoma.')
  write('note',warning?'Preview paused. No match can be claimed.':[
  'The original stays here for comparison.','Only the practice setting changed.','Check all four public fields.','Preview paused. All four fields changed.','Fresh document, same passkey.','All four public fields match.','Preview only. Sharing stays off.'
- ][i]??'Only one belongs to the original setup.')
+ ][i]??'See if your receiving card still matches.')
 },'Close and reopen')
 
 const lab=document.createElement('dialog')
@@ -86,5 +89,15 @@ async function experiment(){
    report.innerHTML='<p data-verify-result data-state="inconclusive">Comparison incomplete. No receiving address verified. Check WebAssembly support and try again.</p>'
  } finally {again.disabled=false}
 }
-elem('[data-verify-now]').onclick=experiment
+elem('[data-verify-now]').onclick=()=>{
+ if(elem('[data-run]').textContent==='Pause')elem('[data-run]').click()
+ void experiment()
+}
 again.onclick=experiment
+
+elem('.seal').onclick=()=>elem(elem('[data-next]').hasAttribute('disabled')?'[data-restart]':'[data-next]').click()
+
+elem('article').onclick=event=>{
+ const hit=event.target as Element
+ if(!hit.closest('button')&&!window.getSelection()?.toString())elem('.seal').click()
+}

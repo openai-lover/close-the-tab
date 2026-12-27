@@ -1,10 +1,10 @@
 {
-  "previousRevision": "4333571378084a9745cecac7caae16c3541f781c",
-  "scope": "The site archive includes additional opt-in trials. The movie and captured playback document the preceding version. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "previousRevision": "9891ea91bc8d676a7de708c5c5e8f251bbe1b2df",
+  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 16,
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "c33dd4eb73b62f82c72a398540f976144df24c27217ee6c1720e9d2d09b589c3",
+    "deployments/web.tar.gz": "567b13a3d08618fba772193f57d8d548f52878afad93d8947779ad619e0a8e66",
     "media/pitch.mp4": "787f7ca0effffee60b973f17d07e66b2b6ff04923c0a6a40c864930e6e79aae8",
     "media/captions.en.srt": "22a1e5ce0b06f9f9f1583daa6d71f2d17108e8987cbe227380ec4fd973f201b8",
     "media/thumbnail.png": "7eb62d40f5a04447df567ba31490c477b94ed3488d370bf47b39711b87849a0f"
@@ -15,15 +15,15 @@
     "assets/common-eTPYoVhE.css": "def6ac6a106424924fe17ecb35c8cc6fd325cd07fce5c2e6c9c199ed07125408",
     "assets/device-C5mRVhDV.js": "b4fa20c0141775017533410611fd38e6c398393b587e4df21e4a6876f1ba2808",
     "assets/device-IjWf4vg0.css": "c446810886c3c30ddc7698b668bb9870d943348438b7907cbf45cc4c93a03e33",
-    "assets/index-CznxM7wS.js": "47dc14fc2eb3ddf46d4eff973f8dcc09b79dff72c5a61f8187955923c936d1c5",
-    "assets/index-J3YqopPx.css": "8a8bf8cdee7655e01c4506a0c659a5d01362df11bbe23e31c4bb6908d5dcc89d",
+    "assets/index-ChrBw2iV.js": "e314564c2558d85b77e7ba90dc015937d9adb063aaafca705598a24a045fa9cc",
+    "assets/index-Dbma9t6O.css": "504a2eb11e8126233d13524911cb456397afeccb8ef8d51f88f214d75ec223cf",
     "assets/index_bg-Weirz-tA.wasm": "277f561fe2674b82ee69254e62dad043d8cab6363ccec2e31acfcd6f84215631",
     "assets/manifest-1se9LiPo.js": "ee8b0523e59143575626e7fa3694da609a2815966ebf88ff17a79f229c3b1a4c",
     "assets/practice-BP82AT7Q.js": "82518c93c1a2ae5e5d4af812995c6c98e3172c68f5d51b0e8f16d4df1ac97303",
     "assets/practice-Bj6xeAX3.js": "5b68b7e4b69651dadb502d821f50501ef6e599977fa61185ea090540ea58944c",
     "assets/practice-hLWa7aeQ.css": "ea74e3751ff73a5f5c1302347e2fd31c741f9e61904aa61c164e6476c18b9ced",
     "device.html": "6da1f6eb46733fddb3083e7245d9d518559931595a154e912b694cc5262950ac",
-    "index.html": "69a04fec7a399cf77e518c9c15e18fb41a213a722ad41ed9d2481dc04f6d3714",
+    "index.html": "2e5931a1d9b199b69445df081a559de99963d6fad7a4c74a632234a72fdf5dc1",
     "practice.html": "8e2f5b2acda15f3465c5b72155499b4ce4e078445452cd2bbc93fb1b26eae86f"
   },
   "duration": 135,
@@ -34,5 +34,15 @@
     "text": "Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
     "second": " · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4pdZGa73…tksLmex\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n32C8EFjn…HTcAeZj\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
+  "interfaceChecks": {
+    "environment": "Local production build in Chrome. Public read-only data where applicable.",
+    "viewportWidths": [
+      1440,
+      390,
+      320,
+      1024
+    ],
+    "checked": "First screen, example replay, and desktop verification. No horizontal page overflow observed."
   }
 }

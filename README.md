@@ -1,4 +1,10 @@
 # Close the Tab
+
+## Interactive edition
+
+Close and reopen the practice envelope. Run the SDK to compare addresses with two synthetic inputs. The optional device trial is separate.
+
+[Open the updated app](https://close-the-tab-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
 ## Optional device trial
 
 [Try on this device](https://close-the-tab-kyuminkim.vercel.app/device.html). Use the live HTTPS origin in one tab. Create a new practice passkey only if you want to test this device. Use it five times, approving each prompt yourself. Each observation runs in a fresh document with a new challenge. Checks cover the reference, repeat, setting change, restoration and missing reference. Cancellation, missing PRF output and an invalid session stay unverified. Always clear the trial and remove only the newly created practice passkey in the device's passkey manager. Passkeys may sync.
