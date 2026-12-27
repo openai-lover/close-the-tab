@@ -1,13 +1,13 @@
 {
-  "previousRevision": "cc924fdc5da6dcbccf85550985e8f7a88fbb4322",
-  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "b43feac2cec7e3c56af54c493aca172920ad737e",
+  "scope": "English walkthrough of the interactive public build. The UI and verification routines are unchanged. Filming does not imply a new settlement, wallet interaction or user study.",
   "tests": 16,
   "version": "2026-12-27",
   "sourceFiles": {
     "deployments/web.tar.gz": "06c62063572e29e4a4d31aa9abc7803fba0f33433c437171c7464a8fb0189d06",
-    "media/pitch.mp4": "787f7ca0effffee60b973f17d07e66b2b6ff04923c0a6a40c864930e6e79aae8",
-    "media/captions.en.srt": "22a1e5ce0b06f9f9f1583daa6d71f2d17108e8987cbe227380ec4fd973f201b8",
-    "media/thumbnail.png": "7eb62d40f5a04447df567ba31490c477b94ed3488d370bf47b39711b87849a0f"
+    "media/pitch.mp4": "1cd5d676bc88cf0b2fa66bae78934031d29341f911cd0993b5a832afb0cafdf5",
+    "media/captions.en.srt": "568784160f66dfa48803def840cbc9e92af4a325fcfd755cc26b972dd73ab4d0",
+    "media/thumbnail.png": "ec16b46804dd357d8867ff032534a1022f75d4abeb58bd17e9ff30466a698461"
   },
   "assets": {
     "assets/address-Blo_6mhH.js": "f7b806f4562e03e7812bb5be42863ed84ebb4d4dfe8bdbf54c1d22ea7574ab66",
@@ -30,12 +30,10 @@
   },
   "duration": 135,
   "verification": {
-    "start": 44.75,
-    "end": 64,
-    "measuredClickMs": 112,
-    "text": "Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
-    "second": " · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4pdZGa73…tksLmex\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n32C8EFjn…HTcAeZj\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "capture": "media/capture.json",
+    "quality": "media/qc.json",
+    "timeline": "media/timeline.json",
+    "scope": "Screen recordings combine example inputs with the checks identified in each chapter. Playback time is not network latency."
   },
   "interfaceChecks": {
     "environment": "Local production build in Chrome. Public read-only data where applicable.",

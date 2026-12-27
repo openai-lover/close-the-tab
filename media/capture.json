@@ -1,57 +1,103 @@
 {
-  "version": "159.0.8154.113",
-  "viewport": [
-    1440,
-    720
+  "timingNotes": [
+    "late [data-pick=\"missing\"] 1655"
   ],
-  "duration": 135,
-  "sourceFrames": 271,
-  "verification": {
-    "start": 44.75,
-    "end": 64,
-    "measuredClickMs": 112,
-    "text": "Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
-    "second": " · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4pdZGa73…tksLmex\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n32C8EFjn…HTcAeZj\nHold · Different receiving keys\n0 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study. · Would you share this card?\n\nTry two synthetic keys. Every address passes the format check.\n\nOriginal\nChange setting\nSwap key\nRestore\nNo reference\nReference\n4LTWcMfF…c3nzmBf\nCandidate\n4LTWcMfF…c3nzmBf\nMatch · Preview available\n4 / 4 fields\nFive SDK runs here in 21 ms · Simulated PRF outputs · No payment\nSeparate test · Two virtual passkeys\n\nWith setting A, swapping keys matched 0/4 fields. Returning to the first matched 4/4.\n\n8 sign-ins checked · 8 replays blocked\nNo physical device or user study.",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
-  },
-  "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
-  "replayHz": 2,
+  "origin": "https://close-the-tab-kyuminkim.vercel.app",
+  "seconds": 135,
+  "width": 1440,
+  "height": 810,
+  "fps": 30,
+  "frameCount": 4050,
+  "start": "2026-12-27T12:02:19.854Z",
+  "ok": true,
+  "errors": [],
+  "sourceSHA256": "cfc128eae9806da609f85b1673b4c51dbb940b687506b3bffa7c1f3d5fc95eb2",
   "actions": [
     {
-      "at": 0.4,
-      "op": "click",
-      "completed": 0.4
+      "at": 4038,
+      "action": "[data-run]",
+      "x": 203,
+      "y": 535
     },
     {
-      "at": 45,
-      "op": "click",
-      "completed": 45
+      "at": 46104,
+      "action": "[data-fault]",
+      "x": 219,
+      "y": 543
     },
     {
-      "at": 83.5,
-      "op": "click",
-      "completed": 83.5
+      "at": 55089,
+      "action": "[data-fault]",
+      "x": 218,
+      "y": 543
     },
     {
-      "at": 84,
-      "op": "click",
-      "completed": 84
+      "at": 64059,
+      "action": "[data-verify-now]",
+      "x": 1259,
+      "y": 46
     },
     {
-      "at": 102,
-      "op": "click",
-      "completed": 102
+      "at": 73051,
+      "action": "[data-pick=\"setting\"]",
+      "x": 607,
+      "y": 326
     },
     {
-      "at": 119,
-      "op": "click",
-      "completed": 119
+      "at": 82155,
+      "action": "[data-pick=\"key\"]",
+      "x": 715,
+      "y": 326
     },
     {
-      "at": 120,
-      "op": "click",
-      "completed": 120
+      "at": 91089,
+      "action": "[data-pick=\"restore\"]",
+      "x": 799,
+      "y": 326
+    },
+    {
+      "at": 101655,
+      "action": "[data-pick=\"missing\"]",
+      "x": 893,
+      "y": 326
+    },
+    {
+      "at": 108769,
+      "action": "[data-pick=\"restore\"]",
+      "x": 799,
+      "y": 326
+    },
+    {
+      "at": 111025,
+      "action": "txt:How we checked",
+      "x": 720,
+      "y": 553
+    },
+    {
+      "at": 116804,
+      "action": "escape"
+    },
+    {
+      "at": 118070,
+      "action": "[data-tools] summary",
+      "x": 720,
+      "y": 774
+    },
+    {
+      "at": 119542,
+      "action": "[data-evidence]",
+      "x": 643,
+      "y": 774
+    },
+    {
+      "at": 126008,
+      "action": "escape"
+    },
+    {
+      "at": 127079,
+      "action": "[data-restart]",
+      "x": 385,
+      "y": 522
     }
-  ],
-  "scriptErrors": []
+  ]
 }

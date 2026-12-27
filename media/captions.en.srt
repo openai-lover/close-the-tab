@@ -1,123 +1,74 @@
 1
-00:00:00,000 --> 00:00:05,000
-I signed in. Can I still
-receive at the same address?
+00:00:00,180 --> 00:00:08,840
+You signed back in with the same passkey.
+Is this still your receiving address?
 
 2
-00:00:05,000 --> 00:00:08,000
-Let’s close the tab.
+00:00:09,180 --> 00:00:17,840
+One setting changed. Anoma built a valid
+address, but the saved one differs.
 
 3
-00:00:08,000 --> 00:00:13,000
-This is a practice upgrade.
-Same passkey, fresh session.
+00:00:18,180 --> 00:00:26,840
+All four parts changed. We keep the card
+closed and restore the first setting.
 
 4
-00:00:13,000 --> 00:00:18,000
-The new address passes
-the format check too.
+00:00:27,180 --> 00:00:35,840
+Restore the setting and Anoma rebuilds
+the saved address. Every part matches.
 
 5
-00:00:18,000 --> 00:00:22,000
-Look at the two addresses.
-They’re different.
+00:00:36,180 --> 00:00:44,840
+Now we can preview the card. We shared
+no payment link and moved no funds.
 
 6
-00:00:22,000 --> 00:00:27,000
-A format check alone would
-let me share the wrong one.
+00:00:45,180 --> 00:00:53,840
+Remove the saved address. Now we can sign
+in and still have nothing to compare.
 
 7
-00:00:27,000 --> 00:00:32,000
-Restore the original settings.
-Build the address again.
+00:00:54,180 --> 00:01:02,840
+Restore the saved card. We can check
+the new address against a trusted copy.
 
 8
-00:00:32,000 --> 00:00:37,000
-This time, all four public fields match.
+00:01:03,180 --> 00:01:11,840
+Here we run the Anoma software with
+practice inputs. No sign-in is needed.
 
 9
-00:00:37,000 --> 00:00:45,000
-I can preview the card. This
-exercise never sends a payment link.
+00:01:12,180 --> 00:01:20,840
+Keep the key fixed and change one setting.
+Watch the two addresses diverge.
 
 10
-00:00:45,120 --> 00:00:49,350
-Try a fresh practice input
-with the Anoma software.
+00:01:21,180 --> 00:01:29,840
+Now change the key itself. A different key
+can also produce a valid address.
 
 11
-00:00:49,620 --> 00:00:54,350
-We also tested two virtual
-passkeys in a browser.
+00:01:30,180 --> 00:01:38,840
+Return to the original inputs.
+All four parts of the address match again.
 
 12
-00:00:54,620 --> 00:00:58,850
-Switch keys. None of
-the four fields match.
+00:01:39,180 --> 00:01:47,840
+The software can build an address without
+a reference. It cannot confirm a match.
 
 13
-00:00:59,120 --> 00:01:03,850
-Restore the original key.
-All four match again.
+00:01:48,180 --> 00:01:56,840
+We compare the full public fields,
+even when the screen shortens the address.
 
 14
-00:01:04,000 --> 00:01:09,000
-Each attempt began in a fresh document.
+00:01:57,180 --> 00:02:05,840
+Our browser used a virtual passkey.
+We still need a physical device trial.
 
 15
-00:01:09,000 --> 00:01:15,000
-We kept the credential and
-the authenticator input fixed.
-
-16
-00:01:15,000 --> 00:01:19,000
-Only one application setting changed.
-
-17
-00:01:19,000 --> 00:01:24,000
-This was our upgrade test. No
-AnomaPay incident occurred.
-
-18
-00:01:24,000 --> 00:01:30,000
-Now remove the original
-address from the comparison.
-
-19
-00:01:30,000 --> 00:01:36,000
-The app can still build an address.
-But what can it compare it to?
-
-20
-00:01:36,000 --> 00:01:42,000
-With no trusted reference,
-the preview stays closed.
-
-21
-00:01:42,000 --> 00:01:46,000
-Device support matters too.
-
-22
-00:01:46,000 --> 00:01:53,000
-A passkey can work even when the
-required private result is missing.
-
-23
-00:01:53,000 --> 00:01:59,000
-A cancelled check also leaves
-the address unverified.
-
-24
-00:01:59,000 --> 00:02:06,000
-Our browser test used a virtual device.
-A physical device is still pending.
-
-25
-00:02:06,000 --> 00:02:11,000
-Before sharing a receiving
-card, try closing the tab.
-
-26
-00:02:11,000 --> 00:02:15,000
-Can you recreate the same address?
+00:02:06,180 --> 00:02:14,840
+Choose Close and reopen. Would you share
+the address before comparing both cards?

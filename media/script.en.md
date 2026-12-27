@@ -1,53 +1,63 @@
 # Close the Tab
 
-00:00:00  I signed in. Can I still receive at the same address?
+**00:00 · Would you share this card?**  
+You signed back in with the same passkey. Is this still your receiving address?  
+_Virtual passkey replay_
 
-00:00:05  Let’s close the tab.
+**00:09 · Two valid addresses**  
+One setting changed. Anoma built a valid address, but the saved one differs.  
+_Virtual passkey replay_
 
-00:00:08  This is a practice upgrade. Same passkey, fresh session.
+**00:18 · Check all four parts**  
+All four parts changed. We keep the card closed and restore the first setting.  
+_Virtual passkey replay_
 
-00:00:13  The new address passes the format check too.
+**00:27 · The address returns**  
+Restore the setting and Anoma rebuilds the saved address. Every part matches.  
+_Virtual passkey replay_
 
-00:00:18  Look at the two addresses. They’re different.
+**00:36 · A preview only**  
+Now we can preview the card. We shared no payment link and moved no funds.  
+_Practice account_
 
-00:00:22  A format check alone would let me share the wrong one.
+**00:45 · Remove the saved address**  
+Remove the saved address. Now we can sign in and still have nothing to compare.  
+_Missing reference test_
 
-00:00:27  Restore the original settings. Build the address again.
+**00:54 · Bring the reference back**  
+Restore the saved card. We can check the new address against a trusted copy.  
+_Practice account_
 
-00:00:32  This time, all four public fields match.
+**01:03 · Try the software**  
+Here we run the Anoma software with practice inputs. No sign-in is needed.  
+_Local Anoma SDK_
 
-00:00:37  I can preview the card. This exercise never sends a payment link.
+**01:12 · Change one setting**  
+Keep the key fixed and change one setting. Watch the two addresses diverge.  
+_Synthetic input_
 
-00:00:45  Try a fresh practice input with the Anoma software.
+**01:21 · Switch the key**  
+Now change the key itself. A different key can also produce a valid address.  
+_Synthetic input_
 
-00:00:49  We also tested two virtual passkeys in a browser.
+**01:30 · Restore the original**  
+Return to the original inputs. All four parts of the address match again.  
+_Synthetic input_
 
-00:00:54  Switch keys. None of the four fields match.
+**01:39 · No reference, no preview**  
+The software can build an address without a reference. It cannot confirm a match.  
+_Synthetic input_
 
-00:00:59  Restore the original key. All four match again.
+**01:48 · What the check compares**  
+We compare the full public fields, even when the screen shortens the address.  
+_Local Anoma SDK_
 
-00:01:04  Each attempt began in a fresh document.
+**01:57 · What we tested**  
+Our browser used a virtual passkey. We still need a physical device trial.  
+_Recorded browser test_
 
-00:01:09  We kept the credential and the authenticator input fixed.
+**02:06 · Try the envelope**  
+Choose Close and reopen. Would you share the address before comparing both cards?  
+_Interactive demo_
 
-00:01:15  Only one application setting changed.
-
-00:01:19  This was our upgrade test. No AnomaPay incident occurred.
-
-00:01:24  Now remove the original address from the comparison.
-
-00:01:30  The app can still build an address. But what can it compare it to?
-
-00:01:36  With no trusted reference, the preview stays closed.
-
-00:01:42  Device support matters too.
-
-00:01:46  A passkey can work even when the required private result is missing.
-
-00:01:53  A cancelled check also leaves the address unverified.
-
-00:01:59  Our browser test used a virtual device. A physical device is still pending.
-
-00:02:06  Before sharing a receiving card, try closing the tab.
-
-00:02:11  Can you recreate the same address?
+[Try the app](https://close-the-tab-kyuminkim.vercel.app/)

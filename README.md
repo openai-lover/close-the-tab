@@ -1,10 +1,20 @@
 # Close the Tab
 
+A successful sign-in can still produce the wrong receiving address. Close the Tab checks an AnomaPay address before you share a payment link.
+
+[Try the app](https://close-the-tab-kyuminkim.vercel.app/) · [Watch the English demo](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/captions.en.srt) · [Check the files](deployments/walkthrough.json)
+
 ## Interactive edition
 
-Close the envelope and reopen it. Compare the saved and rebuilt addresses, then change one setting in the SDK trial. The replay uses a recorded virtual passkey. No funds move.
+Open the envelope. Choose Try Anoma SDK, change one setting, then restore it.
 
-[Open the updated app](https://close-the-tab-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+The browser derives addresses with the Anoma SDK using fresh practice inputs. A separate virtual authenticator test completed eight sign-ins and rejected eight replay attempts. This is a practice flow. No physical authenticator, user study or real payment was involved.
+
+[Film and reproduction](media/README.md) · [Browser capture](media/capture.json) · [Media checks](media/qc.json) · [Submission links](submission/links.json)
+
+## Technical record
+
+The notes below preserve earlier experiments and their limitations. Some controls had different names in those builds. Use the interactive edition above for the current walkthrough.
 
 ## Optional device trial
 
@@ -15,15 +25,14 @@ The page uses SimpleWebAuthn locally for the origin, RP, challenge, signature an
 Run `node scripts/device-test.mjs` after building to exercise an intercepted copy with a Chrome virtual authenticator. Add `--live` to check the deployed HTTPS version in a fresh Chrome profile with the same virtual controls. Never count this as a physical device test or a participant.
 
 
-## Current browser check
+## Earlier browser test
 
 Run Anoma SDK derives addresses from two fresh practice inputs. Change the setting or swap keys and all four receiving fields change. Restore both to match. In a separate browser test, two virtual credentials completed eight sign-ins. Eight replay attempts failed. No physical device, real payment or user study was involved.
 
-## Judge walkthrough · 26 December 2026
+## Trial notes · 26 December 2026
 
 **Run Anoma SDK** creates two synthetic inputs in the browser. A different setting or a different key can produce a valid address with zero matching fields. Restore both to match all four. A separate local Chrome run checked eight virtual sign-ins and blocked all eight replays. The public replay requests no passkey or payment. A separate, opt-in device page supports a new practice credential.
 
-[Open the interactive check](https://close-the-tab-kyuminkim.vercel.app/) · [Watch the new pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
 [Interactive demo](https://close-the-tab-kyuminkim.vercel.app/) · [English pitch](https://close-the-tab-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/close-the-tab/blob/3db15f7e4172b2e055fcedf7c1d874a1dd1bd8d1/src/anoma/address.ts) · [Release checks](deployments/release.json)
 
@@ -70,7 +79,7 @@ The optional [isolated lab](local-lab/README.md) repeats the original setting in
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The historical release record describes an earlier build. For current file hashes use the [walkthrough manifest](deployments/walkthrough.json).
 
 ## Two separate tests
 

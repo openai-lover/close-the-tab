@@ -1,208 +1,115 @@
 {
   "title": "Close the Tab",
+  "sponsor": "AnomaPay",
   "duration": 135,
-  "actions": [
-    [
-      0.4,
-      "click",
-      "[data-run]"
-    ],
-    [
-      45,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      83.5,
-      "click",
-      "[data-close]"
-    ],
-    [
-      84,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      102,
-      "click",
-      "[data-device]"
-    ],
-    [
-      119,
-      "click",
-      "[data-close]"
-    ],
-    [
-      120,
-      "click",
-      "[data-fault]"
-    ]
+  "fps": 30,
+  "url": "https://close-the-tab-kyuminkim.vercel.app/",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "heading": "Would you share this card?",
+      "evidence": "Virtual passkey replay",
+      "caption": "You signed back in with the same passkey. Is this still your receiving address?"
+    },
+    {
+      "start": 9,
+      "end": 18,
+      "heading": "Two valid addresses",
+      "evidence": "Virtual passkey replay",
+      "caption": "One setting changed. Anoma built a valid address, but the saved one differs."
+    },
+    {
+      "start": 18,
+      "end": 27,
+      "heading": "Check all four parts",
+      "evidence": "Virtual passkey replay",
+      "caption": "All four parts changed. We keep the card closed and restore the first setting."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "heading": "The address returns",
+      "evidence": "Virtual passkey replay",
+      "caption": "Restore the setting and Anoma rebuilds the saved address. Every part matches."
+    },
+    {
+      "start": 36,
+      "end": 45,
+      "heading": "A preview only",
+      "evidence": "Practice account",
+      "caption": "Now we can preview the card. We shared no payment link and moved no funds."
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "heading": "Remove the saved address",
+      "evidence": "Missing reference test",
+      "caption": "Remove the saved address. Now we can sign in and still have nothing to compare."
+    },
+    {
+      "start": 54,
+      "end": 63,
+      "heading": "Bring the reference back",
+      "evidence": "Practice account",
+      "caption": "Restore the saved card. We can check the new address against a trusted copy."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "heading": "Try the software",
+      "evidence": "Local Anoma SDK",
+      "caption": "Here we run the Anoma software with practice inputs. No sign-in is needed."
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "heading": "Change one setting",
+      "evidence": "Synthetic input",
+      "caption": "Keep the key fixed and change one setting. Watch the two addresses diverge."
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "heading": "Switch the key",
+      "evidence": "Synthetic input",
+      "caption": "Now change the key itself. A different key can also produce a valid address."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "heading": "Restore the original",
+      "evidence": "Synthetic input",
+      "caption": "Return to the original inputs. All four parts of the address match again."
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "heading": "No reference, no preview",
+      "evidence": "Synthetic input",
+      "caption": "The software can build an address without a reference. It cannot confirm a match."
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "heading": "What the check compares",
+      "evidence": "Local Anoma SDK",
+      "caption": "We compare the full public fields, even when the screen shortens the address."
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "heading": "What we tested",
+      "evidence": "Recorded browser test",
+      "caption": "Our browser used a virtual passkey. We still need a physical device trial."
+    },
+    {
+      "start": 126,
+      "end": 135,
+      "heading": "Try the envelope",
+      "evidence": "Interactive demo",
+      "caption": "Choose Close and reopen. Would you share the address before comparing both cards?"
+    }
   ],
-  "thumb": 54,
-  "checks": [
-    2,
-    42,
-    48,
-    54,
-    61,
-    68,
-    134
-  ],
-  "viewport": [
-    1440,
-    720
-  ],
-  "replayHz": 2,
-  "captions": [
-    [
-      0,
-      5,
-      "I signed in. Can I still receive at the same address?"
-    ],
-    [
-      5,
-      8,
-      "Let\u2019s close the tab."
-    ],
-    [
-      8,
-      13,
-      "This is a practice upgrade. Same passkey, fresh session."
-    ],
-    [
-      13,
-      18,
-      "The new address passes the format check too."
-    ],
-    [
-      18,
-      22,
-      "Look at the two addresses. They\u2019re different."
-    ],
-    [
-      22,
-      27,
-      "A format check alone would let me share the wrong one."
-    ],
-    [
-      27,
-      32,
-      "Restore the original settings. Build the address again."
-    ],
-    [
-      32,
-      37,
-      "This time, all four public fields match."
-    ],
-    [
-      37,
-      45,
-      "I can preview the card. This exercise never sends a payment link."
-    ],
-    [
-      45.12,
-      49.35,
-      "Try a fresh practice input with the Anoma software."
-    ],
-    [
-      49.62,
-      54.35,
-      "We also tested two virtual passkeys in a browser."
-    ],
-    [
-      54.62,
-      58.85,
-      "Switch keys. None of the four fields match."
-    ],
-    [
-      59.12,
-      63.85,
-      "Restore the original key. All four match again."
-    ],
-    [
-      64,
-      69,
-      "Each attempt began in a fresh document."
-    ],
-    [
-      69,
-      75,
-      "We kept the credential and the authenticator input fixed."
-    ],
-    [
-      75,
-      79,
-      "Only one application setting changed."
-    ],
-    [
-      79,
-      84,
-      "This was our upgrade test. No AnomaPay incident occurred."
-    ],
-    [
-      84,
-      90,
-      "Now remove the original address from the comparison."
-    ],
-    [
-      90,
-      96,
-      "The app can still build an address. But what can it compare it to?"
-    ],
-    [
-      96,
-      102,
-      "With no trusted reference, the preview stays closed."
-    ],
-    [
-      102,
-      106,
-      "Device support matters too."
-    ],
-    [
-      106,
-      113,
-      "A passkey can work even when the required private result is missing."
-    ],
-    [
-      113,
-      119,
-      "A cancelled check also leaves the address unverified."
-    ],
-    [
-      119,
-      126,
-      "Our browser test used a virtual device. A physical device is still pending."
-    ],
-    [
-      126,
-      131,
-      "Before sharing a receiving card, try closing the tab."
-    ],
-    [
-      131,
-      135,
-      "Can you recreate the same address?"
-    ]
-  ],
-  "website": "close-the-tab-kyuminkim.vercel.app",
-  "verification": [
-    44.75,
-    64,
-    "Would you share this card?"
-  ],
-  "changes": [
-    [
-      48.5,
-      "[data-pick=setting]"
-    ],
-    [
-      54,
-      "[data-pick=key]"
-    ],
-    [
-      59,
-      "[data-pick=restore]"
-    ]
-  ]
+  "action": "Close and reopen"
 }
